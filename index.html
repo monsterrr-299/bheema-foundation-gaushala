@@ -3,411 +3,358 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#174d35">
 <meta name="description" content="Bheema Foundation Gaushala, Shivpuri, Madhya Pradesh.">
 <title>Bheema Foundation Gaushala | Shivpuri</title>
 
 <style>
 :root{
-  --g:#174d35;
-  --g2:#26734b;
-  --mint:#eaf4ed;
-  --cream:#fbfdf9;
-  --ink:#1c2b22;
-  --muted:#65736a;
+--g:#174d35;
+--g2:#26734b;
+--mint:#eaf4ed;
+--cream:#fbfdf9;
+--ink:#1c2b22;
+--muted:#65736a;
 }
 
-*{
-  box-sizing:border-box;
-}
+*{box-sizing:border-box;margin:0;padding:0}
 
 html{
-  scroll-behavior:smooth;
-  scroll-padding-top:85px;
+scroll-behavior:smooth;
+scroll-padding-top:80px;
 }
 
 body{
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--cream);
-  color:var(--ink);
-  line-height:1.6;
-  overflow-x:hidden;
+font-family:Arial,Helvetica,sans-serif;
+background:var(--cream);
+color:var(--ink);
+line-height:1.6;
+overflow-x:hidden;
 }
 
-img{
-  max-width:100%;
-}
-
-a{
-  color:inherit;
-  text-decoration:none;
-}
-
-.wrap{
-  width:min(1120px,92%);
-  margin:auto;
-}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{width:92%;max-width:1120px;margin:auto}
 
 /* HEADER */
 
 header{
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:#ffffffed;
-  border-bottom:1px solid #e5ece6;
+position:sticky;
+top:0;
+z-index:1000;
+background:#fffffff5;
+border-bottom:1px solid #e5ece6;
 }
 
 .nav{
-  min-height:76px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:15px;
+min-height:72px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:12px;
 }
 
 .brand{
-  display:flex;
-  align-items:center;
-  gap:11px;
-  font-weight:800;
-  color:var(--g);
-  min-width:0;
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:800;
+color:var(--g);
+font-size:15px;
 }
 
 .logo{
-  width:52px;
-  height:52px;
-  border-radius:50%;
-  background:white;
-  object-fit:contain;
-  border:1px solid #e6eee7;
-  flex-shrink:0;
+width:48px;
+height:48px;
+border-radius:50%;
+object-fit:contain;
+border:1px solid #e6eee7;
+background:white;
 }
 
 .brand small{
-  display:block;
-  font-size:10px;
-  letter-spacing:2px;
-  color:var(--muted);
+display:block;
+font-size:10px;
+letter-spacing:1.5px;
+color:var(--muted);
 }
 
 nav{
-  display:flex;
-  gap:18px;
-  font-size:14px;
-  font-weight:700;
+display:flex;
+gap:20px;
+font-size:14px;
+font-weight:700;
 }
 
-nav a:hover{
-  color:var(--g2);
-}
+nav a:hover{color:var(--g2)}
 
 .nav-cta,.btn{
-  display:inline-block;
-  background:var(--g);
-  color:white;
-  padding:12px 18px;
-  border-radius:999px;
-  font-weight:700;
+display:inline-block;
+background:var(--g);
+color:white;
+padding:11px 18px;
+border-radius:30px;
+font-weight:700;
 }
 
 .menu{
-  display:none;
-  background:none;
-  border:0;
-  font-size:26px;
-  color:var(--g);
-  cursor:pointer;
+display:none;
+border:0;
+background:none;
+color:var(--g);
+font-size:27px;
+cursor:pointer;
 }
 
-/* HERO BANNER */
+/* HERO */
 
 .hero{
-  min-height:540px;
-  display:flex;
-  align-items:center;
-  position:relative;
-  background:
-    linear-gradient(90deg,rgba(10,43,27,.78),rgba(10,43,27,.20)),
-    url('gaushala-cover.png') center center/cover no-repeat;
-  color:white;
+min-height:520px;
+display:flex;
+align-items:center;
+background:
+linear-gradient(90deg,rgba(10,43,27,.75),rgba(10,43,27,.2)),
+url('gaushala-cover.png') center/cover no-repeat;
+color:white;
 }
 
 .hero-inner{
-  padding:90px 0;
-  max-width:680px;
+padding:75px 0;
+max-width:680px;
 }
 
 .eyebrow{
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:3px;
-  text-transform:uppercase;
-  color:#e1eee4;
+font-size:12px;
+font-weight:800;
+letter-spacing:3px;
+text-transform:uppercase;
+color:#e1eee4;
 }
 
 h1{
-  font-size:clamp(38px,6vw,66px);
-  line-height:1.05;
-  margin:16px 0;
+font-size:clamp(36px,6vw,65px);
+line-height:1.08;
+margin:16px 0;
 }
 
 .hero p{
-  font-size:18px;
-  max-width:580px;
+font-size:18px;
+margin-bottom:12px;
 }
 
 .hero .btn{
-  background:white;
-  color:var(--g);
-  margin:8px 8px 0 0;
+background:white;
+color:var(--g);
+margin:8px 7px 0 0;
 }
 
 .outline{
-  background:transparent!important;
-  color:white!important;
-  border:1px solid #ffffffaa;
+background:transparent!important;
+color:white!important;
+border:1px solid white;
 }
 
-/* GENERAL SECTIONS */
+/* SECTIONS */
 
-section{
-  padding:70px 0;
-}
+section{padding:65px 0}
 
 .head{
-  text-align:center;
-  max-width:700px;
-  margin:0 auto 35px;
+text-align:center;
+max-width:700px;
+margin:0 auto 35px;
 }
 
 .kicker{
-  color:var(--g2);
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:2px;
-  text-transform:uppercase;
+color:var(--g2);
+font-size:12px;
+font-weight:800;
+letter-spacing:2px;
+text-transform:uppercase;
 }
 
 h2{
-  color:var(--g);
-  font-size:clamp(28px,4vw,40px);
-  line-height:1.15;
-  margin:9px 0 14px;
+color:var(--g);
+font-size:clamp(27px,4vw,40px);
+line-height:1.2;
+margin:10px 0 15px;
 }
 
-.muted,.head p{
-  color:var(--muted);
-}
+.muted,.head p{color:var(--muted)}
 
 /* ABOUT */
 
 .grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:36px;
-  align-items:center;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+align-items:center;
 }
 
 .photo{
-  width:100%;
-  height:360px;
-  object-fit:cover;
-  border-radius:22px;
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:20px;
 }
 
 /* FACILITIES */
 
-.soft{
-  background:var(--mint);
-}
+.soft{background:var(--mint)}
 
 .cards{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
 }
 
 .card{
-  background:white;
-  border:1px solid #e6eee7;
-  border-radius:18px;
-  overflow:hidden;
-  transition:transform .2s,box-shadow .2s;
-}
-
-.card:hover{
-  transform:translateY(-4px);
-  box-shadow:0 10px 25px #174d3515;
+background:white;
+border:1px solid #e6eee7;
+border-radius:18px;
+overflow:hidden;
 }
 
 .card img{
-  width:100%;
-  height:195px;
-  object-fit:cover;
+width:100%;
+height:200px;
+object-fit:cover;
 }
 
-.body{
-  padding:18px;
-}
+.card .body{padding:18px}
 
-.card h3,.contact h3{
-  color:var(--g);
-  margin:0 0 8px;
-}
+.card h3,.contact h3{color:var(--g);margin-bottom:8px}
 
 /* DONATION */
 
 .donate{
-  background:var(--g);
-  color:white;
-  border-radius:24px;
-  padding:35px;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:25px;
-  align-items:center;
+background:var(--g);
+color:white;
+border-radius:24px;
+padding:32px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+align-items:center;
 }
 
-.donate h2{
-  color:white;
-}
+.donate h2{color:white}
 
 .donate p{
-  color:#e3eee6;
-}
-
-.donate .btn{
-  background:white;
-  color:var(--g);
+color:#e3eee6;
+margin:12px 0;
 }
 
 .qr{
-  background:white;
-  color:var(--ink);
-  padding:18px;
-  border-radius:18px;
-  text-align:center;
+background:white;
+color:var(--ink);
+padding:20px;
+border-radius:18px;
+text-align:center;
+min-width:0;
+}
+
+.qr h3{
+font-size:23px;
+margin-bottom:15px;
 }
 
 .qr img{
-  width:min(100%,330px);
-  display:block;
-  margin:10px auto;
-  border-radius:8px;
+width:min(100%,330px);
+height:auto;
+margin:12px auto;
+object-fit:contain;
+border-radius:8px;
 }
 
 .upi{
-  font-weight:800;
-  word-break:break-word;
-  color:var(--g);
+font-weight:800;
+word-break:break-word;
+color:var(--g);
+margin-top:10px;
 }
 
 /* CONTACT */
 
 .contact-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
 }
 
 .contact{
-  background:white;
-  border:1px solid #e6eee7;
-  padding:23px;
-  border-radius:18px;
+background:white;
+border:1px solid #e6eee7;
+padding:23px;
+border-radius:18px;
 }
 
 .socials{
-  display:flex;
-  gap:9px;
-  flex-wrap:wrap;
-  margin-top:14px;
+display:flex;
+gap:9px;
+flex-wrap:wrap;
+margin-top:14px;
 }
 
 .socials a{
-  background:var(--mint);
-  color:var(--g);
-  padding:9px 12px;
-  border-radius:999px;
-  font-weight:700;
-  font-size:14px;
+background:var(--mint);
+color:var(--g);
+padding:9px 12px;
+border-radius:25px;
+font-weight:700;
+font-size:13px;
 }
 
 .map{
-  color:var(--g2);
-  font-weight:800;
-  text-decoration:underline;
+color:var(--g2);
+font-weight:800;
+text-decoration:underline;
 }
 
 /* FOOTER */
 
 footer{
-  background:#103a28;
-  color:#e8f1e9;
-  padding:28px 0;
+background:#103a28;
+color:#e8f1e9;
+padding:28px 0;
 }
 
 .foot{
-  display:flex;
-  justify-content:space-between;
-  gap:15px;
-  flex-wrap:wrap;
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
 }
 
 /* TABLET */
 
 @media(max-width:800px){
 
-  .nav{
-    min-height:68px;
-  }
+nav{
+display:none;
+position:absolute;
+top:72px;
+left:0;
+right:0;
+background:white;
+padding:20px 5%;
+flex-direction:column;
+gap:15px;
+box-shadow:0 8px 15px #00000012;
+}
 
-  nav{
-    display:none;
-    position:absolute;
-    top:68px;
-    left:0;
-    right:0;
-    background:white;
-    padding:20px 5%;
-    flex-direction:column;
-    gap:15px;
-    box-shadow:0 8px 15px #00000012;
-  }
+nav.open{display:flex}
 
-  nav.open{
-    display:flex;
-  }
+.menu{display:block}
+.nav-cta{display:none}
 
-  .menu{
-    display:block;
-  }
+.grid,.donate,.contact-grid{
+grid-template-columns:1fr;
+}
 
-  .nav-cta{
-    display:none;
-  }
+.cards{grid-template-columns:repeat(2,1fr)}
 
-  .grid,
-  .donate,
-  .contact-grid{
-    grid-template-columns:1fr;
-  }
-
-  .cards{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .hero{
-    min-height:480px;
-  }
-
-  .hero-inner{
-    padding:65px 0;
-  }
+.hero{min-height:460px}
 
 }
 
@@ -415,112 +362,77 @@ footer{
 
 @media(max-width:560px){
 
-  .wrap{
-    width:91%;
-  }
+.wrap{width:91%}
 
-  section{
-    padding:48px 0;
-  }
+section{padding:48px 0}
 
-  .brand{
-    gap:8px;
-    font-size:13px;
-  }
+.nav{min-height:65px}
 
-  .brand small{
-    font-size:9px;
-    letter-spacing:1px;
-  }
+nav{top:65px}
 
-  .logo{
-    width:43px;
-    height:43px;
-  }
+.brand{font-size:13px;gap:8px}
 
-  .nav{
-    min-height:65px;
-  }
+.brand small{
+font-size:9px;
+letter-spacing:1px;
+}
 
-  nav{
-    top:65px;
-  }
+.logo{
+width:43px;
+height:43px;
+}
 
-  .hero{
-    min-height:460px;
-    background-position:center center;
-    text-align:center;
-  }
+.hero{
+min-height:450px;
+text-align:center;
+background-position:center;
+}
 
-  .hero-inner{
-    padding:65px 0;
-    margin:auto;
-  }
+.hero-inner{padding:60px 0}
 
-  .hero h1{
-    font-size:39px;
-  }
+.hero h1{font-size:39px}
 
-  .hero p{
-    font-size:16px;
-  }
+.hero p{font-size:16px}
 
-  .hero .btn{
-    margin:7px 4px;
-    padding:11px 15px;
-    font-size:14px;
-  }
+.hero .btn{
+font-size:13px;
+padding:11px 14px;
+margin:6px 3px;
+}
 
-  .eyebrow{
-    font-size:10px;
-    letter-spacing:2px;
-  }
+.eyebrow{
+font-size:10px;
+letter-spacing:2px;
+}
 
-  .grid{
-    gap:22px;
-  }
+.grid{gap:22px}
 
-  .photo{
-    height:250px;
-    border-radius:16px;
-  }
+.photo{
+height:250px;
+border-radius:16px;
+}
 
-  .cards{
-    grid-template-columns:1fr;
-    gap:17px;
-  }
+.cards{grid-template-columns:1fr}
 
-  .card img{
-    height:210px;
-  }
+.card img{height:210px}
 
-  .donate{
-    padding:22px;
-    border-radius:18px;
-    gap:20px;
-  }
+.donate{
+padding:20px;
+border-radius:18px;
+gap:20px;
+}
 
-  .qr{
-    padding:13px;
-  }
+.qr{padding:15px}
 
-  .contact{
-    padding:19px;
-  }
+.qr img{width:100%;max-width:300px}
 
-  .socials{
-    gap:7px;
-  }
+.contact{padding:19px}
 
-  .socials a{
-    font-size:12px;
-  }
-
-  .foot{
-    flex-direction:column;
-    text-align:center;
-    gap:9px;
-  }
+.foot{
+flex-direction:column;
+text-align:center;
+gap:10px;
+}
 
 }
 
@@ -528,23 +440,22 @@ footer{
 
 @media(max-width:360px){
 
-  .brand{
-    font-size:11px;
-  }
+.brand{font-size:11px}
 
-  .logo{
-    width:38px;
-    height:38px;
-  }
+.logo{
+width:38px;
+height:38px;
+}
 
-  .hero h1{
-    font-size:34px;
-  }
+.hero h1{font-size:34px}
 
-  .hero .btn{
-    font-size:12px;
-    padding:10px 12px;
-  }
+}
+
+/* LARGE SCREEN */
+
+@media(min-width:1200px){
+
+.hero{min-height:580px}
 
 }
 </style>
@@ -612,7 +523,9 @@ src="gaushala-cover.jpg"
 alt="Bheema Foundation Gaushala">
 
 <div>
+
 <div class="kicker">About us</div>
+
 <h2>Bheema Foundation Gaushala</h2>
 
 <p class="muted">
@@ -701,9 +614,10 @@ you can also contact us at
 </div>
 
 <div class="qr">
+
 <h3>Donate via UPI</h3>
 
-<img src="donation-qr.jpg"
+<img src="donation-qr.jpg.png"
 alt="Bheema Foundation Gaushala donation QR code">
 
 <div class="upi">
@@ -711,8 +625,8 @@ UPI ID: 6387048496@pthdfc
 </div>
 
 <p>Account name shown by UPI: Arun Pratap Chadiya</p>
-</div>
 
+</div>
 </div>
 </div>
 </section>
@@ -730,6 +644,7 @@ UPI ID: 6387048496@pthdfc
 <div class="contact-grid">
 
 <div class="contact">
+
 <h3>📍 Address</h3>
 
 <p>
@@ -743,6 +658,7 @@ rel="noopener"
 href="https://share.google/ON59FBZjumPF2VDCS">
 Open in Google Maps →
 </a>
+
 </div>
 
 <div class="contact">
@@ -786,8 +702,6 @@ YouTube
 </section>
 
 </main>
-
-<!-- FOOTER -->
 
 <footer>
 <div class="wrap foot">
