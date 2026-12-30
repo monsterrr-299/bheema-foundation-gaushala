@@ -9,7 +9,7 @@
 <title>Bheema Foundation Gaushala | Shivpuri</title>
 
 <style>
-:root{
+:root {
 --g:#174d35;
 --g2:#26734b;
 --mint:#eaf4ed;
@@ -18,445 +18,174 @@
 --muted:#65736a;
 }
 
-*{box-sizing:border-box;margin:0;padding:0}
-
-html{
-scroll-behavior:smooth;
-scroll-padding-top:80px;
-}
-
-body{
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth;scroll-padding-top:80px}
+body {
 font-family:Arial,Helvetica,sans-serif;
 background:var(--cream);
 color:var(--ink);
 line-height:1.6;
 overflow-x:hidden;
 }
+img {max-width:100%;display:block}
+a {text-decoration:none;color:inherit}
+.wrap {width:92%;max-width:1120px;margin:auto}
 
-img{max-width:100%;display:block}
-a{text-decoration:none;color:inherit}
-.wrap{width:92%;max-width:1120px;margin:auto}
-
-/* HEADER */
-
-header{
-position:sticky;
-top:0;
-z-index:1000;
-background:#fffffff5;
-border-bottom:1px solid #e5ece6;
+header {
+position:sticky;top:0;z-index:1000;
+background:#fffffff5;border-bottom:1px solid #e5ece6;
+}
+.nav {
+min-height:72px;display:flex;align-items:center;
+justify-content:space-between;gap:12px;
+}
+.brand {
+display:flex;align-items:center;gap:10px;
+font-weight:800;color:var(--g);font-size:15px;
+}
+.logo {
+width:48px;height:48px;border-radius:50%;
+object-fit:contain;border:1px solid #e6eee7;background:white;
+}
+.brand small {
+display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);
+}
+nav {display:flex;gap:17px;font-size:14px;font-weight:700}
+nav a:hover {color:var(--g2)}
+.nav-cta,.btn {
+display:inline-block;background:var(--g);color:white;
+padding:11px 18px;border-radius:30px;font-weight:700;
+border:0;cursor:pointer;
+}
+.menu {
+display:none;border:0;background:none;color:var(--g);
+font-size:27px;cursor:pointer;
 }
 
-.nav{
-min-height:72px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:12px;
-}
-
-.brand{
-display:flex;
-align-items:center;
-gap:10px;
-font-weight:800;
-color:var(--g);
-font-size:15px;
-}
-
-.logo{
-width:48px;
-height:48px;
-border-radius:50%;
-object-fit:contain;
-border:1px solid #e6eee7;
-background:white;
-}
-
-.brand small{
-display:block;
-font-size:10px;
-letter-spacing:1.5px;
-color:var(--muted);
-}
-
-nav{
-display:flex;
-gap:20px;
-font-size:14px;
-font-weight:700;
-}
-
-nav a:hover{color:var(--g2)}
-
-.nav-cta,.btn{
-display:inline-block;
-background:var(--g);
-color:white;
-padding:11px 18px;
-border-radius:30px;
-font-weight:700;
-}
-
-.menu{
-display:none;
-border:0;
-background:none;
-color:var(--g);
-font-size:27px;
-cursor:pointer;
-}
-
-/* HERO */
-
-.hero{
-min-height:520px;
-display:flex;
-align-items:center;
+.hero {
+min-height:520px;display:flex;align-items:center;
 background:
 linear-gradient(90deg,rgba(10,43,27,.75),rgba(10,43,27,.2)),
 url('gaushala-cover.png') center/cover no-repeat;
 color:white;
 }
-
-.hero-inner{
-padding:75px 0;
-max-width:680px;
+.hero-inner {padding:75px 0;max-width:680px}
+.eyebrow {
+font-size:12px;font-weight:800;letter-spacing:3px;
+text-transform:uppercase;color:#e1eee4;
 }
+h1 {font-size:clamp(36px,6vw,65px);line-height:1.08;margin:16px 0}
+.hero p {font-size:18px;margin-bottom:12px}
+.hero .btn {background:white;color:var(--g);margin:8px 7px 0 0}
+.outline {background:transparent!important;color:white!important;border:1px solid white}
 
-.eyebrow{
-font-size:12px;
-font-weight:800;
-letter-spacing:3px;
-text-transform:uppercase;
-color:#e1eee4;
+section {padding:65px 0}
+.head {text-align:center;max-width:700px;margin:0 auto 35px}
+.kicker {
+color:var(--g2);font-size:12px;font-weight:800;
+letter-spacing:2px;text-transform:uppercase;
 }
+h2 {color:var(--g);font-size:clamp(27px,4vw,40px);line-height:1.2;margin:10px 0 15px}
+.muted,.head p {color:var(--muted)}
 
-h1{
-font-size:clamp(36px,6vw,65px);
-line-height:1.08;
-margin:16px 0;
+.grid {display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.photo {width:100%;height:350px;object-fit:cover;border-radius:20px}
+.soft {background:var(--mint)}
+.cards {display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card {
+background:white;border:1px solid #e6eee7;
+border-radius:18px;overflow:hidden;
 }
+.card img {width:100%;height:200px;object-fit:cover}
+.card .body {padding:18px}
+.card h3,.contact h3 {color:var(--g);margin-bottom:8px}
 
-.hero p{
-font-size:18px;
-margin-bottom:12px;
+.donate {
+background:var(--g);color:white;border-radius:24px;padding:32px;
+display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;
 }
+.donate h2 {color:white}
+.donate p {color:#e3eee6;margin:12px 0}
+.qr {background:white;color:var(--ink);padding:20px;border-radius:18px;text-align:center}
+.qr h3 {font-size:23px;margin-bottom:15px}
+.qr img {width:min(100%,330px);height:auto;margin:12px auto;object-fit:contain;border-radius:8px}
+.upi {font-weight:800;word-break:break-word;color:var(--g);margin-top:10px}
 
-.hero .btn{
-background:white;
-color:var(--g);
-margin:8px 7px 0 0;
+.contact-grid {display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact {
+background:white;border:1px solid #e6eee7;
+padding:23px;border-radius:18px;
 }
-
-.outline{
-background:transparent!important;
-color:white!important;
-border:1px solid white;
+.socials {display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.socials a {
+background:var(--mint);color:var(--g);padding:9px 12px;
+border-radius:25px;font-weight:700;font-size:13px;
 }
+.map {color:var(--g2);font-weight:800;text-decoration:underline}
 
-/* SECTIONS */
-
-section{padding:65px 0}
-
-.head{
-text-align:center;
-max-width:700px;
-margin:0 auto 35px;
+.review-box {
+background:white;border:1px solid #e6eee7;border-radius:18px;
+padding:25px;max-width:650px;margin:auto;
 }
-
-.kicker{
-color:var(--g2);
-font-size:12px;
-font-weight:800;
-letter-spacing:2px;
-text-transform:uppercase;
+.review-box label {display:block;font-weight:700;color:var(--g);margin-top:14px}
+.review-box input,.review-box textarea,.review-box select {
+width:100%;padding:13px;margin-top:7px;
+border:1px solid #ccd8ce;border-radius:9px;
+font:inherit;background:white;color:var(--ink);
 }
-
-h2{
-color:var(--g);
-font-size:clamp(27px,4vw,40px);
-line-height:1.2;
-margin:10px 0 15px;
+.review-box textarea {min-height:110px;resize:vertical}
+.review-box button {margin-top:18px}
+.status {margin-top:12px;font-weight:700}
+.admin-panel {max-width:750px;margin:25px auto}
+.admin-panel h3 {color:var(--g)}
+.review-item {
+border:1px solid #dce8de;border-radius:12px;
+padding:16px;margin-top:13px;background:white;
 }
+.review-item h4 {color:var(--g)}
+.stars {color:#d49a16;font-size:21px;letter-spacing:2px}
+.admin-login {max-width:450px;margin:20px auto}
 
-.muted,.head p{color:var(--muted)}
+footer {background:#103a28;color:#e8f1e9;padding:28px 0}
+.foot {display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 
-/* ABOUT */
-
-.grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:35px;
-align-items:center;
+@media(max-width:800px) {
+nav {
+display:none;position:absolute;top:72px;left:0;right:0;
+background:white;padding:20px 5%;flex-direction:column;
+gap:15px;box-shadow:0 8px 15px #00000012;
 }
-
-.photo{
-width:100%;
-height:350px;
-object-fit:cover;
-border-radius:20px;
+nav.open {display:flex}
+.menu {display:block}
+.nav-cta {display:none}
+.grid,.donate,.contact-grid {grid-template-columns:1fr}
+.cards {grid-template-columns:repeat(2,1fr)}
+.hero {min-height:460px}
 }
-
-/* FACILITIES */
-
-.soft{background:var(--mint)}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:18px;
-}
-
-.card{
-background:white;
-border:1px solid #e6eee7;
-border-radius:18px;
-overflow:hidden;
-}
-
-.card img{
-width:100%;
-height:200px;
-object-fit:cover;
-}
-
-.card .body{padding:18px}
-
-.card h3,.contact h3{color:var(--g);margin-bottom:8px}
-
-/* DONATION */
-
-.donate{
-background:var(--g);
-color:white;
-border-radius:24px;
-padding:32px;
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:25px;
-align-items:center;
-}
-
-.donate h2{color:white}
-
-.donate p{
-color:#e3eee6;
-margin:12px 0;
-}
-
-.qr{
-background:white;
-color:var(--ink);
-padding:20px;
-border-radius:18px;
-text-align:center;
-min-width:0;
-}
-
-.qr h3{
-font-size:23px;
-margin-bottom:15px;
-}
-
-.qr img{
-width:min(100%,330px);
-height:auto;
-margin:12px auto;
-object-fit:contain;
-border-radius:8px;
-}
-
-.upi{
-font-weight:800;
-word-break:break-word;
-color:var(--g);
-margin-top:10px;
-}
-
-/* CONTACT */
-
-.contact-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:18px;
-}
-
-.contact{
-background:white;
-border:1px solid #e6eee7;
-padding:23px;
-border-radius:18px;
-}
-
-.socials{
-display:flex;
-gap:9px;
-flex-wrap:wrap;
-margin-top:14px;
-}
-
-.socials a{
-background:var(--mint);
-color:var(--g);
-padding:9px 12px;
-border-radius:25px;
-font-weight:700;
-font-size:13px;
-}
-
-.map{
-color:var(--g2);
-font-weight:800;
-text-decoration:underline;
-}
-
-/* FOOTER */
-
-footer{
-background:#103a28;
-color:#e8f1e9;
-padding:28px 0;
-}
-
-.foot{
-display:flex;
-justify-content:space-between;
-gap:15px;
-flex-wrap:wrap;
-}
-
-/* TABLET */
-
-@media(max-width:800px){
-
-nav{
-display:none;
-position:absolute;
-top:72px;
-left:0;
-right:0;
-background:white;
-padding:20px 5%;
-flex-direction:column;
-gap:15px;
-box-shadow:0 8px 15px #00000012;
-}
-
-nav.open{display:flex}
-
-.menu{display:block}
-.nav-cta{display:none}
-
-.grid,.donate,.contact-grid{
-grid-template-columns:1fr;
-}
-
-.cards{grid-template-columns:repeat(2,1fr)}
-
-.hero{min-height:460px}
-
-}
-
-/* MOBILE */
-
-@media(max-width:560px){
-
-.wrap{width:91%}
-
-section{padding:48px 0}
-
-.nav{min-height:65px}
-
-nav{top:65px}
-
-.brand{font-size:13px;gap:8px}
-
-.brand small{
-font-size:9px;
-letter-spacing:1px;
-}
-
-.logo{
-width:43px;
-height:43px;
-}
-
-.hero{
-min-height:450px;
-text-align:center;
-background-position:center;
-}
-
-.hero-inner{padding:60px 0}
-
-.hero h1{font-size:39px}
-
-.hero p{font-size:16px}
-
-.hero .btn{
-font-size:13px;
-padding:11px 14px;
-margin:6px 3px;
-}
-
-.eyebrow{
-font-size:10px;
-letter-spacing:2px;
-}
-
-.grid{gap:22px}
-
-.photo{
-height:250px;
-border-radius:16px;
-}
-
-.cards{grid-template-columns:1fr}
-
-.card img{height:210px}
-
-.donate{
-padding:20px;
-border-radius:18px;
-gap:20px;
-}
-
-.qr{padding:15px}
-
-.qr img{width:100%;max-width:300px}
-
-.contact{padding:19px}
-
-.foot{
-flex-direction:column;
-text-align:center;
-gap:10px;
-}
-
-}
-
-/* SMALL PHONES */
-
-@media(max-width:360px){
-
-.brand{font-size:11px}
-
-.logo{
-width:38px;
-height:38px;
-}
-
-.hero h1{font-size:34px}
-
-}
-
-/* LARGE SCREEN */
-
-@media(min-width:1200px){
-
-.hero{min-height:580px}
-
+@media(max-width:560px) {
+.wrap {width:91%}
+section {padding:48px 0}
+.nav {min-height:65px}
+nav {top:65px}
+.brand {font-size:13px;gap:8px}
+.brand small {font-size:9px;letter-spacing:1px}
+.logo {width:43px;height:43px}
+.hero {min-height:450px;text-align:center;background-position:center}
+.hero-inner {padding:60px 0}
+.hero h1 {font-size:39px}
+.hero p {font-size:16px}
+.hero .btn {font-size:13px;padding:11px 14px;margin:6px 3px}
+.eyebrow {font-size:10px;letter-spacing:2px}
+.grid {gap:22px}
+.photo {height:250px;border-radius:16px}
+.cards {grid-template-columns:1fr}
+.card img {height:210px}
+.donate {padding:20px;border-radius:18px;gap:20px}
+.qr {padding:15px}
+.qr img {width:100%;max-width:300px}
+.contact {padding:19px}
+.foot {flex-direction:column;text-align:center;gap:10px}
+.review-box {padding:18px}
 }
 </style>
 </head>
@@ -465,238 +194,174 @@ height:38px;
 
 <header>
 <div class="wrap nav">
-
 <a class="brand" href="#home">
 <img class="logo" src="bheema-logo.jpg" alt="Bheema Foundation logo">
-<span>
-BHEEMA FOUNDATION
-<small>GAUSHALA · SHIVPURI</small>
-</span>
+<span>BHEEMA FOUNDATION<small>GAUSHALA · SHIVPURI</small></span>
 </a>
 
 <button class="menu" aria-label="Open menu"
-onclick="document.querySelector('nav').classList.toggle('open')">
-☰
-</button>
+onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
 
 <nav>
 <a href="#about">About</a>
 <a href="#facilities">Facilities</a>
 <a href="#donate">Donate</a>
+<a href="#reviews">Reviews</a>
 <a href="#contact">Contact</a>
 </nav>
 
 <a class="nav-cta" href="#donate">Donate</a>
-
 </div>
 </header>
 
 <main>
 
-<!-- HERO -->
-
 <section class="hero" id="home">
 <div class="wrap hero-inner">
-
 <div class="eyebrow">Compassion · Care · Protection</div>
-
 <h1>A safe home.<br>A kinder world.</h1>
-
-<p>
-Welcome to Bheema Foundation Gaushala.
-We provide care, food and proper shelter for cows and bulls.
-</p>
-
+<p>Welcome to Bheema Foundation Gaushala.
+We provide care, food and proper shelter for cows and bulls.</p>
 <a class="btn" href="#about">About Our Gaushala</a>
 <a class="btn outline" href="#donate">Support Us</a>
-
 </div>
 </section>
-
-<!-- ABOUT -->
 
 <section id="about">
 <div class="wrap grid">
-
-<img class="photo"
-src="gaushala-cover.jpg"
-alt="Bheema Foundation Gaushala">
-
+<img class="photo" src="gaushala-cover.jpg" alt="Bheema Foundation Gaushala">
 <div>
-
 <div class="kicker">About us</div>
-
 <h2>Bheema Foundation Gaushala</h2>
-
-<p class="muted">
-Located behind Pipersama Mandi in Shivpuri,
-Madhya Pradesh, Bheema Foundation Gaushala
-is committed to caring for cows and bulls.
-</p>
-
-<p class="muted">
-Proper shelter facilities are provided for all
-cows and bulls at the gaushala.
-</p>
-
+<p class="muted">Located behind Pipersama Mandi in Shivpuri, Madhya Pradesh, Bheema Foundation Gaushala is committed to caring for cows and bulls.</p>
+<p class="muted">Proper shelter facilities are provided for all cows and bulls at the gaushala.</p>
 </div>
 </div>
 </section>
 
-<!-- FACILITIES -->
-
 <section class="soft" id="facilities">
 <div class="wrap">
-
 <div class="head">
 <div class="kicker">Our facilities</div>
 <h2>Everyday care for our animals</h2>
 </div>
-
 <div class="cards">
-
 <article class="card">
 <img src="gaushala-cover.jpg" alt="Gaushala">
-<div class="body">
-<h3>Daily Feeding</h3>
-<p class="muted">
-Green grass, water and dry fodder (bhusa).
-</p>
-</div>
+<div class="body"><h3>Daily Feeding</h3><p class="muted">Green grass, water and dry fodder (bhusa).</p></div>
 </article>
-
 <article class="card">
 <img src="gaushala-cover.jpg" alt="Gaushala shelter">
-<div class="body">
-<h3>Proper Shelter</h3>
-<p class="muted">
-Proper shelter facilities for all cows and bulls.
-</p>
-</div>
+<div class="body"><h3>Proper Shelter</h3><p class="muted">Proper shelter facilities for all cows and bulls.</p></div>
 </article>
-
 <article class="card">
 <img src="bheema-logo.jpg" alt="Bheema Foundation logo">
-<div class="body">
-<h3>Veterinary Doctor</h3>
-<p class="muted">
-A veterinary doctor is available at the gaushala.
-</p>
-</div>
+<div class="body"><h3>Veterinary Doctor</h3><p class="muted">A veterinary doctor is available at the gaushala.</p></div>
 </article>
-
 </div>
 </div>
 </section>
-
-<!-- DONATION -->
 
 <section id="donate">
 <div class="wrap">
-
 <div class="donate">
-
 <div>
 <div class="eyebrow">Support our gaushala</div>
-
 <h2>Help us care for cows and bulls</h2>
-
-<p>
-Your contribution can support the care of cows
-and bulls at Bheema Foundation Gaushala.
-</p>
-
-<p>
-For donations through any payment app,
-you can also contact us at
-<a href="tel:+919926863231"><b>9926863231</b></a>.
-</p>
+<p>Your contribution can support the care of cows and bulls at Bheema Foundation Gaushala.</p>
+<p>For donations through any payment app, you can also contact us at
+<a href="tel:+919926863231"><b>9926863231</b></a>.</p>
 </div>
-
 <div class="qr">
-
 <h3>Donate via UPI</h3>
-
-<img src="donation-qr.jpg.jpg"
-alt="Bheema Foundation Gaushala donation QR code">
-
-<div class="upi">
-UPI ID: 6387048496@pthdfc
-</div>
-
+<img src="donation-qr.jpg.jpg" alt="Bheema Foundation Gaushala donation QR code">
+<div class="upi">UPI ID: 6387048496@pthdfc</div>
 <p>Account name shown by UPI: Arun Pratap Chadiya</p>
-
 </div>
 </div>
 </div>
 </section>
 
-<!-- CONTACT -->
+<!-- PRIVATE REVIEWS -->
+<section class="soft" id="reviews">
+<div class="wrap">
+<div class="head">
+<div class="kicker">Share your experience</div>
+<h2>Rate Bheema Foundation Gaushala</h2>
+<p>Your feedback is valuable to us. Your rating and review will be private.</p>
+</div>
+
+<div class="review-box">
+<form id="reviewForm">
+<label for="reviewName">Your Name</label>
+<input id="reviewName" maxlength="60" required>
+
+<label for="reviewRating">Your Rating</label>
+<select id="reviewRating" required>
+<option value="">Select your rating</option>
+<option value="5">★★★★★ - Excellent</option>
+<option value="4">★★★★ - Very Good</option>
+<option value="3">★★★ - Good</option>
+<option value="2">★★ - Average</option>
+<option value="1">★ - Needs Improvement</option>
+</select>
+
+<label for="reviewText">Your Review</label>
+<textarea id="reviewText" maxlength="1000" required></textarea>
+
+<button class="btn" type="submit" id="submitReview">Submit Review</button>
+<p class="status" id="reviewMessage" aria-live="polite"></p>
+</form>
+</div>
+
+<div style="text-align:center;margin-top:25px">
+<button class="btn" id="adminLoginButton" type="button">Admin Login</button>
+</div>
+
+<div class="review-box admin-login" id="loginBox" hidden>
+<h3>Private Admin Login</h3>
+<label for="adminEmail">Email</label>
+<input id="adminEmail" type="email" autocomplete="username">
+<label for="adminPassword">Password</label>
+<input id="adminPassword" type="password" autocomplete="current-password">
+<button class="btn" id="loginButton" type="button">Login</button>
+<p class="status" id="loginMessage" aria-live="polite"></p>
+</div>
+
+<div class="review-box admin-panel" id="adminPanel" hidden>
+<h2>Private Admin Panel</h2>
+<p class="muted">Only your authenticated admin account can view submitted reviews.</p>
+<button class="btn" id="logoutButton" type="button">Logout</button>
+<p class="status" id="adminMessage"></p>
+<div id="reviewsList"></div>
+</div>
+</div>
+</section>
 
 <section id="contact">
 <div class="wrap">
-
 <div class="head">
 <div class="kicker">Get in touch</div>
 <h2>Contact Bheema Foundation Gaushala</h2>
 </div>
 
 <div class="contact-grid">
-
 <div class="contact">
-
 <h3>📍 Address</h3>
-
-<p>
-Pipersama Mandi ke piche,<br>
-Shivpuri, Madhya Pradesh, India
-</p>
-
-<a class="map"
-target="_blank"
-rel="noopener"
-href="https://share.google/ON59FBZjumPF2VDCS">
-Open in Google Maps →
-</a>
-
+<p>Pipersama Mandi ke piche,<br>Shivpuri, Madhya Pradesh, India</p>
+<a class="map" target="_blank" rel="noopener" href="https://share.google/ON59FBZjumPF2VDCS">Open in Google Maps →</a>
 </div>
 
 <div class="contact">
-
 <h3>☎ Contact details</h3>
-
-<p>
-<b>Phone / WhatsApp:</b>
-<a href="tel:+919926863231">9926863231</a>
-</p>
-
-<p>
-<b>Email:</b>
-<a href="mailto:anjanaarun208@gmail.com">
-anjanaarun208@gmail.com
-</a>
-</p>
-
+<p><b>Phone / WhatsApp:</b> <a href="tel:+919926863231">9926863231</a></p>
+<p><b>Email:</b> <a href="mailto:anjanaarun208@gmail.com">anjanaarun208@gmail.com</a></p>
 <div class="socials">
-
-<a target="_blank" rel="noopener"
-href="https://www.facebook.com/share/1MNB8D43KS/">
-Facebook
-</a>
-
-<a target="_blank" rel="noopener"
-href="https://www.instagram.com/bheemafoundation_gaushala?bqrl=MnEzeDk2eDZsNmIy">
-Instagram
-</a>
-
-<a target="_blank" rel="noopener"
-href="https://youtube.com/@bheema_foundation_gaushala?si=U-1rJ8nxQ5pKLe--">
-YouTube
-</a>
-
+<a target="_blank" rel="noopener" href="https://www.facebook.com/share/1MNB8D43KS/">Facebook</a>
+<a target="_blank" rel="noopener" href="https://www.instagram.com/bheemafoundation_gaushala?bqrl=MnEzeDk2eDZsNmIy">Instagram</a>
+<a target="_blank" rel="noopener" href="https://youtube.com/@bheema_foundation_gaushala?si=U-1rJ8nxQ5pKLe--">YouTube</a>
 </div>
 </div>
-
 </div>
 </div>
 </section>
@@ -705,29 +370,193 @@ YouTube
 
 <footer>
 <div class="wrap foot">
-
 <b>BHEEMA FOUNDATION GAUSHALA</b>
-
 <span>Care · Compassion · Protection</span>
-
-<span>
-© <span id="year"></span> Bheema Foundation Gaushala
-</span>
-
+<span>© <span id="year"></span> Bheema Foundation Gaushala</span>
 </div>
 </footer>
 
 <script>
+document.getElementById("year").textContent = new Date().getFullYear();
 
-document.getElementById('year').textContent =
-new Date().getFullYear();
-
-document.querySelectorAll('nav a').forEach(a=>{
-a.addEventListener('click',()=>{
-document.querySelector('nav').classList.remove('open');
+document.querySelectorAll("nav a").forEach(a => {
+a.addEventListener("click", () => document.querySelector("nav").classList.remove("open"));
 });
+</script>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+
+import {
+getAuth,
+signInWithEmailAndPassword,
+onAuthStateChanged,
+signOut
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+import {
+getFirestore,
+collection,
+addDoc,
+getDocs,
+query,
+orderBy,
+deleteDoc,
+doc,
+serverTimestamp
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+const firebaseConfig = {
+apiKey: "AIzaSyDhrS3knFLh058KLdd5PRQi5Ut3fBX2smU",
+authDomain: "bheema-foundation-gaushala.firebaseapp.com",
+projectId: "bheema-foundation-gaushala",
+storageBucket: "bheema-foundation-gaushala.firebasestorage.app",
+messagingSenderId: "167206620737",
+appId: "1:167206620737:web:e1f57c2285a62908a8c0c0",
+measurementId: "G-YHZS2L9CW2"
+};
+
+const ADMIN_UID = "T3LMQLaAqRhLyUEojbsifLwhD4x1";
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+const $ = id => document.getElementById(id);
+
+$("adminLoginButton").addEventListener("click", () => {
+$("loginBox").hidden = !$("loginBox").hidden;
 });
 
+$("reviewForm").addEventListener("submit", async event => {
+event.preventDefault();
+
+const name = $("reviewName").value.trim();
+const rating = Number($("reviewRating").value);
+const review = $("reviewText").value.trim();
+const message = $("reviewMessage");
+
+if (!name || name.length > 60 || !review || review.length > 1000 ||
+!Number.isInteger(rating) || rating < 1 || rating > 5) {
+message.textContent = "Please enter valid details and a rating.";
+return;
+}
+
+$("submitReview").disabled = true;
+message.textContent = "Submitting...";
+
+try {
+await addDoc(collection(db, "reviews"), {
+name,
+rating,
+review,
+createdAt: serverTimestamp()
+});
+
+$("reviewForm").reset();
+message.textContent = "Thank you! Your review has been submitted privately.";
+} catch (error) {
+console.error(error);
+message.textContent = "Submission failed. Please try again later.";
+} finally {
+$("submitReview").disabled = false;
+}
+});
+
+$("loginButton").addEventListener("click", async () => {
+const email = $("adminEmail").value.trim();
+const password = $("adminPassword").value;
+$("loginMessage").textContent = "Signing in...";
+
+try {
+const result = await signInWithEmailAndPassword(auth, email, password);
+
+if (result.user.uid !== ADMIN_UID) {
+await signOut(auth);
+$("loginMessage").textContent = "This account is not authorized as admin.";
+return;
+}
+$("loginMessage").textContent = "Login successful.";
+} catch (error) {
+console.error(error);
+$("loginMessage").textContent = "Login failed. Check your email and password.";
+}
+});
+
+onAuthStateChanged(auth, async user => {
+if (user && user.uid === ADMIN_UID) {
+$("loginBox").hidden = true;
+$("adminPanel").hidden = false;
+await loadReviews();
+} else {
+$("adminPanel").hidden = true;
+}
+});
+
+async function loadReviews() {
+const list = $("reviewsList");
+list.replaceChildren();
+$("adminMessage").textContent = "Loading reviews...";
+
+try {
+const q = query(collection(db, "reviews"), orderBy("createdAt", "desc"));
+const snapshot = await getDocs(q);
+
+$("adminMessage").textContent = snapshot.empty
+? "No reviews submitted yet."
+: `${snapshot.size} review(s) received.`;
+
+snapshot.forEach(item => {
+const data = item.data();
+
+const card = document.createElement("article");
+card.className = "review-item";
+
+const name = document.createElement("h4");
+name.textContent = data.name || "Anonymous";
+
+const stars = document.createElement("div");
+stars.className = "stars";
+stars.textContent = "★".repeat(data.rating || 0) + "☆".repeat(5 - (data.rating || 0));
+
+const content = document.createElement("p");
+content.textContent = data.review || "";
+
+const remove = document.createElement("button");
+remove.className = "btn";
+remove.type = "button";
+remove.textContent = "Delete Review";
+
+remove.addEventListener("click", async () => {
+if (!confirm("Are you sure you want to delete this review?")) return;
+remove.disabled = true;
+try {
+await deleteDoc(doc(db, "reviews", item.id));
+await loadReviews();
+} catch (error) {
+console.error(error);
+$("adminMessage").textContent = "Could not delete review.";
+remove.disabled = false;
+}
+});
+
+card.append(name, stars, content, remove);
+list.append(card);
+});
+} catch (error) {
+console.error(error);
+$("adminMessage").textContent = "Could not load reviews. Check Firestore Rules.";
+}
+}
+
+$("logoutButton").addEventListener("click", async () => {
+try {
+await signOut(auth);
+$("loginMessage").textContent = "Logged out.";
+} catch (error) {
+console.error(error);
+}
+});
 </script>
 
 </body>
